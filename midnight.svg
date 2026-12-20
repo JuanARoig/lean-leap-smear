@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="266" viewBox="0 0 960 266" role="img" aria-labelledby="title desc">
+  <title id="title">When does the smeared clock read midnight?</title>
+  <desc id="desc">The circles mark smeared midnight relative to UTC midnight. In a positive leap it occurs half an SI second early. In a negative leap it occurs half an SI second late.</desc>
+  <rect width="960" height="266" rx="14" fill="#102235"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#f3f8ff">
+    <text x="32" y="40" font-size="23" font-weight="bold">When does the smeared clock read midnight?</text>
+    <path d="M32 60H928" stroke="#35526b"/>
+    <g stroke="#557187" stroke-width="1.5">
+      <path d="M238 123H878M238 192H878"/>
+      <path d="M238 117v12M398 117v12M718 117v12M878 117v12M238 186v12M398 186v12M718 186v12M878 186v12"/>
+    </g>
+    <path d="M558 94V216" stroke="#e7f2ff" stroke-dasharray="5 5" stroke-width="2"/>
+    <text x="558" y="85" text-anchor="middle" font-size="16">UTC midnight</text>
+    <g fill="#64e8cc">
+      <text x="32" y="129" font-size="18" font-weight="bold">Positive leap</text>
+      <path d="M398 123h160" stroke="#64e8cc" stroke-width="4"/>
+      <circle cx="398" cy="123" r="8"/>
+      <text x="398" y="103" text-anchor="middle" font-size="17" font-weight="bold">0.5 s early</text>
+    </g>
+    <g fill="#ffc076">
+      <text x="32" y="198" font-size="18" font-weight="bold">Negative leap</text>
+      <path d="M558 192h160" stroke="#ffc076" stroke-width="4"/>
+      <circle cx="718" cy="192" r="8"/>
+      <text x="718" y="172" text-anchor="middle" font-size="17" font-weight="bold">0.5 s late</text>
+    </g>
+    <g fill="#d3e0ed" font-size="16" text-anchor="middle">
+      <text x="32" y="239" text-anchor="start">SI seconds</text>
+      <text x="238" y="239">−1</text>
+      <text x="398" y="239">−0.5</text>
+      <text x="558" y="239">0</text>
+      <text x="718" y="239">+0.5</text>
+      <text x="878" y="239">+1</text>
+    </g>
+  </g>
+</svg>

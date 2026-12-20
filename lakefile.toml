@@ -1,0 +1,20 @@
+name = "leap-smear"
+version = "0.1.0"
+license = "LicenseRef-MITNC-1.0"
+defaultTargets = ["LeapSmear", "smear"]
+testDriver = "Tests"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "LeapSmear"
+
+[[lean_exe]]
+name = "smear"
+root = "Main"
+
+[[lean_exe]]
+name = "Tests"
+root = "Tests"
